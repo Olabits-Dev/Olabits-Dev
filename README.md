@@ -155,6 +155,7 @@ Whether you have an upcoming mobile app to build, an enterprise web application 
 ## Recent Pushes
 
 <!--START_SECTION:pushes-->
+- `2026-12-30 06:18 UTC` [Olabits-Dev/Olabits_landing-page](https://github.com/Olabits-Dev/Olabits_landing-page) on `publish/msc-cv-update-20261230` (`e90c35c`) - Update CV with ongoing MSc in Software Engineering 
 - `2026-12-14 17:52 UTC` [Olabits-Dev/Olabits_landing-page](https://github.com/Olabits-Dev/Olabits_landing-page) on `publish/update-portfolio-cv` (`372b1b7`) - Update the public portfolio CV 
 - `2026-12-14 16:50 UTC` [Olabits-Dev/Olabits_landing-page](https://github.com/Olabits-Dev/Olabits_landing-page) on `publish/ralot-portfolio` (`38fc9a3`) - Add Ralot Nigeria Limited to the portfolio 
 - `2026-11-20 16:17 UTC` [Olabits-Dev/Olabits_landing-page](https://github.com/Olabits-Dev/Olabits_landing-page) on `dev-sam` (`c22be8f`) - feat: add sticky floating WhatsApp chat widget across all pages for instant lead capture 
@@ -174,7 +175,6 @@ Whether you have an upcoming mobile app to build, an enterprise web application 
 - `2026-05-06 16:35 UTC` [Olabits-Dev/Olabits_landing-page](https://github.com/Olabits-Dev/Olabits_landing-page) on `main` (`f269e61`) - docs: update CV link to Samuel_Atilola_Olawale CV.pdf 
 - `2026-05-05 14:01 UTC` [Olabits-Dev/GMT-Homes-Real_Estate](https://github.com/Olabits-Dev/GMT-Homes-Real_Estate) on `main` (`4f9ca70`) - Add Olabits widget script to layout and reference in types 
 - `2026-05-05 13:55 UTC` [Olabits-Dev/GMT-Homes-Real_Estate](https://github.com/Olabits-Dev/GMT-Homes-Real_Estate) on `main` (`2d062f1`) - Remove ignoreDeprecations to fix Vercel build error 
-- `2026-05-05 13:40 UTC` [Olabits-Dev/GMT-Homes-Real_Estate](https://github.com/Olabits-Dev/GMT-Homes-Real_Estate) on `main` (`7831d9f`) - Update Olabits types with RealEstateBotConfig and legacy support 
 <!--END_SECTION:pushes-->
 
 ---
